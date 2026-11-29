@@ -184,3 +184,20 @@
 - weekly_nov_21 - 1 hora e 30 min - 21/11
 - virtual_weekly_nov_14_nov_22 - 1 hora e 30 min - 22/11
 - virtual_biweekly_oct_10_nov_23 - 1 hora e 30 min - 23/11
+
+# Upsolving
+
+- weekly_sep_12 - 4053. Minimum Operations to Make Every Element Palindromic - 1 hora - 19/11
+- weekly_sep_12 - 4054. Count Shadow Pairs I - 1 hora - 19/11
+- weekly_sep_19 - 4057. Number of Intersecting Interval Pairs II - 1 hora - 20/11
+- weekly_sep_19 - 4058. Maximum Pulse Value After One Subarray Rotation - 1 hora - 22/11
+- biweekly_sep_26 - 4062. Transform Array Using Pair Operations - 1 hora - 22/11
+- biweekly_sep_26 - 4063. Longest Subarray Divisible by K with At Most One Negation I - 1 hora - 22/11
+- weekly_sep_26 - 4067. Longest Subarray With Restricted Pair Sums - 1 hora - 21/11
+- biweekly_oct_24 - 4090. Count Magical Substring Pairs I - 1 hora - 23/11
+- weekly_oct_24 - 4094. Count Frequency Staircase Subarrays I - 1 hora - 23/11
+- weekly_oct_31 - 4098. Minimize the Maximum Value of GCD-Connected Array - 1 hora - 21/11
+- virtual_biweekly_nov_7_nov_8 - 4103. Remove Elements by Type and Color - 1 hora - 25/11
+- virtual_biweekly_nov_7_nov_8 - 4104. Count Valid Substrings II - 1 hora - 21/11
+- biweekly_nov_21 - 4118. Minimum Operations to Make Mountain Array I - 1 hora - 25/11
+- virtual_weekly_nov_14_nov_22 - 4113. Game of Divisible Sums - 1 hora - 22/11
