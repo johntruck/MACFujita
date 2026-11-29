@@ -169,3 +169,18 @@
 - Palindrome Partitioning - 1 hora - 18/11
 - Letter Combinations of a Phone Number - 1 hora - 17/11
 - N-Queens - 1 hora - 17/11
+
+# Contests
+
+- weekly_sep_12 - 1 hora e 30 min - 12/09
+- weekly_sep_19 - 1 hora e 30 min - 19/09
+- biweekly_sep_26 - 1 hora e 30 min - 26/09
+- weekly_sep_26 - 1 hora e 30 min - 26/09
+- biweekly_oct_24 - 1 hora e 30 min - 24/10
+- weekly_oct_24 - 1 hora e 30 min - 24/10
+- weekly_oct_31 - 1 hora e 30 min - 31/10
+- virtual_biweekly_nov_7_nov_8 - 1 hora e 30 min - 08/11
+- biweekly_nov_21 - 1 hora e 30 min - 21/11
+- weekly_nov_21 - 1 hora e 30 min - 21/11
+- virtual_weekly_nov_14_nov_22 - 1 hora e 30 min - 22/11
+- virtual_biweekly_oct_10_nov_23 - 1 hora e 30 min - 23/11
